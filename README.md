@@ -6,6 +6,8 @@ I build software, electronics and infrastructure. Usually the interesting part i
 
 ## Public work
 
+- [ESP32Eduroam](https://artur.panek.tech/work/esp32-eduroam/) — a reusable eduroam/PEAP client for the original ESP32. [Source](https://github.com/artur-panek/esp32-eduroam) · [Release](https://github.com/artur-panek/esp32-eduroam/releases/tag/v1.0.0)
+- [ESP32OpenVPN](https://artur.panek.tech/work/esp32-openvpn/) — OpenVPN 3 Core on ESP32, with a private-peer route and tunnel-bound TCP client. [Source](https://github.com/artur-panek/esp32-openvpn) · [Release](https://github.com/artur-panek/esp32-openvpn/releases/tag/v1.0.0)
 - [RuntimeTruth](https://artur.panek.tech/work/runtimetruth/) — compares Codex runtime settings, permissions and instruction files with a reviewed baseline. It can also verify signed baselines. [Source](https://github.com/sidelobe-labs/runtimetruth) · [PyPI](https://pypi.org/project/runtimetruth/)
 - [PowerContract](https://artur.panek.tech/work/powercontract/) — checks oscilloscope CSV captures against electrical limits and timing requirements written in YAML. [Source](https://github.com/sidelobe-labs/powercontract) · [PyPI](https://pypi.org/project/powercontract/)
 - [HA Blast Radius](https://artur.panek.tech/work/ha-blast-radius/) — finds Home Assistant entity references before a rename or removal. [Source](https://github.com/artur-panek/ha-blast-radius)
@@ -17,6 +19,7 @@ RuntimeTruth and PowerContract are published under [Sidelobe](https://github.com
 
 ## Engineering notes
 
+- [The clock problem with ESP32 enterprise Wi-Fi](https://artur.panek.tech/notes/esp32-eduroam-clock/) — checking a RADIUS certificate before the board can get time from NTP.
 - [Checking power-up timing against a datasheet](https://artur.panek.tech/notes/checking-power-up-timing/) — why comparing scope captures with electrical requirements still often means writing custom scripts.
 - [AI agent configuration at runtime](https://artur.panek.tech/notes/ai-agent-config-vs-runtime/) — how to check the settings Codex actually resolves, not just what a config file says.
 - [Debugging Linux policy routing](https://artur.panek.tech/notes/linux-routing-kernel-evidence/) — start with a kernel route lookup, then inspect the rules and tables behind it.
