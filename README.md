@@ -2,7 +2,7 @@
 
 [Personal website](https://artur.panek.tech/) · [About me](https://artur.panek.tech/about/)
 
-I build software, electronics and infrastructure. Usually the interesting part is where they meet.
+Building across software, electronics and infrastructure. Part-time Electronics Engineer at Formula Electric Belgium.
 
 ## Public work
 
